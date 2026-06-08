@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Mis Favoritos y Visitados - Monumental</title>
+    <link rel="stylesheet" href="estilo.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body class="body-favoritos">
+    <div class="favoritos-wrapper">
+        <div class="titulo-favoritos">MIS FAVORITOS Y VISITADOS</div>
+        
+        <div class="nav-favoritos">
+            <button class="btn-volver-fav" id="backToIndiceBtn">Volver al Indice</button>
+            <button class="btn-volver-fav" id="backToHomeFavBtn">Volver al Inicio</button>
+        </div>
+        
+        <div class="seccion-favoritos">
+            <h2 class="seccion-titulo">Monumentos Favoritos</h2>
+            <div id="favoritosContainer" class="favoritos-grid">
+                <div class="cargando">Cargando tus favoritos...</div>
+            </div>
+            <div id="noFavoritosMsg" class="no-favoritos" style="display: none;">
+                <p>No tienes monumentos favoritos aún.</p>
+                <p>Ve al <a href="indice.html">Indice</a> y marca en los monumentos que mas te gusten.</p>
+            </div>
+        </div>
+        
+        <div class="seccion-visitados">
+            <h2 class="seccion-titulo">Monumentos Visitados</h2>
+            <div id="visitadosContainer" class="favoritos-grid">
+                <div class="cargando">Cargando tus visitados...</div>
+            </div>
+            <div id="noVisitadosMsg" class="no-favoritos" style="display: none;">
+                <p>No has marcado ningun monumento como visitado aun.</p>
+                <p>Ve al <a href="indice.html">Indice</a> y marca los monumentos que ya conoces.</p>
+            </div>
+        </div>
+        
+        <footer style="text-align: center; margin-top: 2rem; color:#bba6e6;">Monumental - Tus lugares favoritos y visitados</footer>
+    </div>
+    
+    <div id="modalEmergente" class="modal">
+        <div class="modal-contenido">
+            <button class="cerrar-modal" id="cerrarModalBtn">Cerrar</button>
+            <img id="modalImg" class="modal-imagen" src="" alt="imagen ampliada">
+            <div id="modalTitle" class="modal-titulo"></div>
+            <div id="modalDesc" class="modal-texto"></div>
+            <div class="botones-modal-fav">
+                <button id="btnAccionModal" class="btn-accion-modal">Quitar de favoritos</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

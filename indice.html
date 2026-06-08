@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Indice</title>
+    <link rel="stylesheet" href="estilo.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body class="body-indice">
+    <div class="index-wrapper">
+        <div class="titulo-index">INDICE INTERACTIVO</div>
+        <div style="text-align: center;"><span class="subtitulo">Selecciona un boton</span></div>
+        
+        <div style="text-align: center; margin-bottom: 1.5rem;">
+            <button class="btn-favoritos" id="verFavoritosBtn">Mis Favoritos</button>
+        </div>
+        
+        <div class="botones-grid" id="botonesContainer">
+
+            <div class="item-boton" 
+                data-img="imagenes/Angel_grande.jpg" 
+                data-title="Angel de la Independencia" 
+                data-desc="El Monumento a la Independencia o Columna de la Independencia es una columna honoraria que se encuentra en la Ciudad de Mexico, en la glorieta localizada en la confluencia de la avenida Paseo de la Reforma y las calles Rio Tiber y Florencia. Es administrado por el Gobierno de la Ciudad de Mexico">
+                <img class="item-imagen" src="imagenes/Angel_chiquillo.jpg" alt="Angel de la Independencia">
+                <div class="item-texto">Angel de la Independencia</div>
+            </div>
+            
+            <div class="item-boton" 
+                data-img="imagenes/Revolucion_grande.jpg" 
+                data-title="Monumento a la Revolucion" 
+                data-desc="El Monumento a la Revolucion es una obra arquitectonica y un mausoleo dedicado a la conmemoracion de la Revolucion mexicana">
+                <img class="item-imagen" src="imagenes/Revolcuon_chiquillo.jpg" alt="Monumento a la Revolucion">
+                <div class="item-texto">Monumento a la Revolucion</div>
+            </div>
+            
+            <div class="item-boton" 
+                data-img="imagenes/Castillo_grande.jpg" 
+                data-title="Castillo Chapultepec" 
+                data-desc="El Castillo de Chapultepec es un edificio ubicado en la primera seccion del bosque de Chapultepec, en la Ciudad de Mexico, a 2325 metros sobre el nivel del mar. Tiene una superficie de 11.8 hectareas y un diseño arquitectonico principalmente barroco y neoclasico.">
+                <img class="item-imagen" src="imagenes/Castillo_chiquillo.jpg" alt="Castillo de Chapultepec">
+                <div class="item-texto">Castillo Chapultepec</div>
+            </div>
+            
+            <div class="item-boton" 
+                data-img="imagenes/Torre_grande.jpg" 
+                data-title="Torre Latino" 
+                data-desc="Area de observacion del prominente rascacielos, comprendida por 6 pisos que incluyen un museo y telescopios.">
+                <img class="item-imagen" src="imagenes/Torre_chiquillo.jpg" alt="Torre Latino">
+                <div class="item-texto">Torre Latino</div>
+            </div>
+            
+            <div class="item-boton" 
+                data-img="imagenes/Coyoacan_grande.jpg" 
+                data-title="Fuente Coyoacan" 
+                data-desc="La Fuente de los Coyotes es el monumento mas iconico y el simbolo maximo de la alcaldia Coyoacan, ubicada en el corazon de la Ciudad de Mexico. Esta famosa escultura de bronce representa la herencia e identidad del barrio.">
+                <img class="item-imagen" src="imagenes/Coyoacan_chiquillo.jpg" alt="Fuente Coyoacan">
+                <div class="item-texto">Fuente Coyoacan</div>
+            </div>
+
+            <div class="item-boton" 
+                data-img="imagenes/Diana_grande.jpg" 
+                data-title="Diana Cazadora" 
+                data-desc="La Diana Cazadora (oficialmente nombrada La Flechadora de las Estrellas del Norte) es una iconica fuente y escultura de bronce ubicada en Paseo de la Reforma, Ciudad de Mexico. Representa a la diosa romana Artemisa (o Diana), apuntando con su arco hacia el cielo nocturno">
+                <img class="item-imagen" src="imagenes/Diana_chiquillo.jpg" alt="Diana Cazadora">
+                <div class="item-texto">Diana Cazadora</div>
+            </div>
+
+            <div class="item-boton" 
+                data-img="imagenes/Madre_grande.jpg" 
+                data-title="Monumento a la madre" 
+                data-desc="El Monumento a la Madre es una construccion en honor a las madres mexicanas ubicado en Ciudad de Mexico, inaugurado el 10 de mayo de 1949. Fue destruida el 19 de septiembre de 2017 tras un sismo de magnitud 7.1° en la escala de Richter que sacudio a la Ciudad de Mexico, y reinaugurada el 21 de noviembre de 2018.">
+                <img class="item-imagen" src="imagenes/Madre_chiquillo.jpg" alt="Monumento a la madre">
+                <div class="item-texto">Monumento a la madre</div>
+            </div>
+            
+            <div class="item-boton" 
+                data-img="imagenes/TemploMayor_grande.jpg" 
+                data-title="Museo del Templo Mayor" 
+                data-desc="El Museo del Templo Mayor resguarda los vestigios arqueologicos del principal recinto ceremonial de los mexicas, ubicado en el Centro Historico de la Ciudad de Mexico.">
+                <img class="item-imagen" src="imagenes/TemploMayor_chiquillo.jpg" alt="Museo del Templo Mayor">
+                <div class="item-texto">Museo del Templo Mayor</div>
+            </div>
+
+            <div class="item-boton" 
+                data-img="imagenes/Monumento43_grande.jpg" 
+                data-title="Monumento a los 43" 
+                data-desc="El Antimonumento +43 fue colocado en Paseo de la Reforma para exigir justicia por la desaparicion de los 43 estudiantes de Ayotzinapa ocurrida en 2014.">
+                <img class="item-imagen" src="imagenes/Monumento43_chiquillo.jpg" alt="Monumento a los 43">
+                <div class="item-texto">Monumento a los 43</div>
+            </div>
+
+            <div class="item-boton" 
+                data-img="imagenes/Satelite_grande.jpg" 
+                data-title="Torres de Satelite" 
+                data-desc="Las Torres de Satelite son un conjunto escultorico urbano ubicado en el Estado de Mexico, considerado uno de los iconos arquitectonicos mas representativos del area metropolitana.">
+                <img class="item-imagen" src="imagenes/Satelite_chiquillo.jpg" alt="Torres de Satelite">
+                <div class="item-texto">Torres de Satelite</div>
+            </div>
+
+            <div class="item-boton" 
+                data-img="imagenes/Cuitlahuac_grande.jpg" 
+                data-title="Monumento a Cuitlahuac" 
+                data-desc="El Monumento a Cuitlahuac honra al penultimo tlatoani mexica, reconocido por liderar la resistencia indigena contra la conquista espanola.">
+                <img class="item-imagen" src="imagenes/Cuitlahuac_chiquillo.jpg" alt="Monumento a Cuitlahuac">
+                <div class="item-texto">Monumento a Cuitlahuac</div>
+            </div>
+
+            <div class="item-boton" 
+                data-img="imagenes/BancoMexico_grande.jpg" 
+                data-title="Banco de Mexico" 
+                data-desc="El edificio principal del Banco de Mexico es una de las construcciones historicas mas importantes del Centro Historico y sede del banco central del pais.">
+                <img class="item-imagen" src="imagenes/BancoMexico_chiquillo.jpg" alt="Banco de Mexico">
+                <div class="item-texto">Banco de Mexico</div>
+            </div>
+
+            <div class="item-boton" 
+                data-img="imagenes/Auditorio_grande.jpg" 
+                data-title="Auditorio Nacional" 
+                data-desc="El Auditorio Nacional es uno de los recintos de espectaculos mas importantes de Mexico y de America Latina, ubicado sobre Paseo de la Reforma.">
+                <img class="item-imagen" src="imagenes/Auditorio_chiquillo.jpg" alt="Auditorio Nacional">
+                <div class="item-texto">Auditorio Nacional</div>
+            </div>
+
+            <div class="item-boton" 
+                data-img="imagenes/Azteca_grande.jpg" 
+                data-title="Estadio Azteca" 
+                data-desc="El Estadio Azteca es uno de los estadios mas emblematicos del mundo y ha sido sede de finales de la Copa Mundial de la FIFA.">
+                <img class="item-imagen" src="imagenes/Azteca_chiquillo.jpg" alt="Estadio Azteca">
+                <div class="item-texto">Estadio Azteca</div>
+            </div>
+
+            <div class="item-boton" 
+                data-img="imagenes/CU_grande.jpg" 
+                data-title="Ciudad Universitaria" 
+                data-desc="Ciudad Universitaria es el campus principal de la UNAM y fue declarado Patrimonio de la Humanidad por la UNESCO en 2007.">
+                <img class="item-imagen" src="imagenes/CU_chiquillo.jpg" alt="Ciudad Universitaria">
+                <div class="item-texto">Ciudad Universitaria</div>
+            </div>
+
+            <div class="item-boton" 
+                data-img="imagenes/IndiosVerdes_grande.jpg" 
+                data-title="Indios Verdes" 
+                data-desc="Los Indios Verdes son dos monumentales esculturas de bronce que representan a los gobernantes mexicas Itzcoatl y Ahuizotl.">
+                <img class="item-imagen" src="imagenes/IndiosVerdes_chiquillo.jpg" alt="Indios Verdes">
+                <div class="item-texto">Indios Verdes</div>
+            </div>
+
+            <div class="item-boton" 
+                data-img="imagenes/Soumaya_grande.jpg" 
+                data-title="Museo Soumaya" 
+                data-desc="El Museo Soumaya alberga una de las colecciones de arte mas importantes de Mexico y destaca por su moderna arquitectura.">
+                <img class="item-imagen" src="imagenes/Soumaya_chiquillo.jpg" alt="Museo Soumaya">
+                <div class="item-texto">Museo Soumaya</div>
+            </div>
+
+            <div class="item-boton" 
+                data-img="imagenes/Hemiciclo_grande.jpg" 
+                data-title="Hemiciclo a Juarez" 
+                data-desc="El Hemiciclo a Juarez es un monumento de marmol dedicado al expresidente Benito Juarez, ubicado en la Alameda Central.">
+                <img class="item-imagen" src="imagenes/Hemiciclo_chiquillo.jpg" alt="Hemiciclo a Juarez">
+                <div class="item-texto">Hemiciclo a Juarez</div>
+            </div>
+
+            <div class="item-boton" 
+                data-img="imagenes/PalacioDeportes_grande.jpg" 
+                data-title="Palacio de los Deportes" 
+                data-desc="El Palacio de los Deportes es un recinto deportivo y de espectaculos inaugurado para los Juegos Olimpicos de 1968.">
+                <img class="item-imagen" src="imagenes/PalacioDeportes_chiquillo.jpg" alt="Palacio de los Deportes">
+                <div class="item-texto">Palacio de los Deportes</div>
+            </div>
+
+            <div class="item-boton" 
+                data-img="imagenes/BellasArtes_grande.jpg" 
+                data-title="Bellas Artes" 
+                data-desc="El Palacio de Bellas Artes es el maximo recinto cultural de Mexico, famoso por su arquitectura y sus murales.">
+                <img class="item-imagen" src="imagenes/BellasArtes_chiquillo.jpg" alt="Bellas Artes">
+                <div class="item-texto">Bellas Artes</div>
+            </div>
+
+            <div class="item-boton" 
+                data-img="imagenes/Catedral_grande.jpg" 
+                data-title="Catedral Metropolitana" 
+                data-desc="La Catedral Metropolitana de la Ciudad de Mexico es la catedral mas grande de America Latina y uno de los edificios historicos mas importantes del pais.">
+                <img class="item-imagen" src="imagenes/Catedral_chiquillo.jpg" alt="Catedral Metropolitana">
+                <div class="item-texto">Catedral Metropolitana</div>
+            </div>
+
+            <div class="item-boton" 
+                data-img="imagenes/NinosHeroes_grande.jpg" 
+                data-title="Ninos Heroes" 
+                data-desc="El Altar a la Patria es un monumento dedicado a los Ninos Heroes que defendieron el Castillo de Chapultepec durante la intervencion estadounidense.">
+                <img class="item-imagen" src="imagenes/NinosHeroes_chiquillo.jpg" alt="Ninos Heroes">
+                <div class="item-texto">Ninos Heroes</div>
+            </div>
+
+            <div class="item-boton" 
+                data-img="imagenes/Caballito_grande.jpg" 
+                data-title="Caballito" 
+                data-desc="Torre Caballito es un edificio ubicado en el Paseo de la Reforma #10, alcaldia Cuauhtemoc en la Ciudad de Mexico, esta equipado con 9 elevadores que son de alta velocidad, se mueven a 6.3 metros por segundo.">
+                <img class="item-imagen" src="imagenes/Caballito_chiquillo.jpg" alt="Caballito">
+                <div class="item-texto">Caballito</div>
+            </div>
+
+            <div class="item-boton" 
+                data-img="imagenes/BBVA_grande.jpg" 
+                data-title="Torre Bancomer" 
+                data-desc="El proposito del Grupo BBVA es poner al alcance de todos las oportunidades de esta nueva era. Este proposito refleja nuestro papel facilitador para ofrecer a nuestros clientes las mejores soluciones bancarias, ayudarles a tomar las mejores decisiones financieras e impactar positivamente en su vida.">
+                <img class="item-imagen" src="imagenes/BBVA_chiquillo.jpg" alt="Torre Bancomer">
+                <div class="item-texto">Torre Bancomer</div>
+            </div>
+
+        </div>
+        
+        <div class="volver-inicio">
+            <button class="btn-volver" id="backToHomeBtn">Volver al inicio</button>
+        </div>
+        
+        <footer style="text-align: center; margin-top: 1rem; color:#c7b2f0; font-size:0.75rem;">Alexis es enserio no nos repruebe nos tenemos que titular no nos repreuebe porfavor quiero terminar la prepa aucsilio</footer>
+    </div>
+
+    <div id="modalEmergente" class="modal">
+        <div class="modal-contenido">
+            <button class="cerrar-modal" id="cerrarModalBtn">Cerrar</button>
+            <img id="modalImg" class="modal-imagen" src="" alt="imagen ampliada">
+            <div id="modalTitle" class="modal-titulo"></div>
+            <div id="modalDesc" class="modal-texto"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

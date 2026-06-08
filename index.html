@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Monumental</title>
+    <link rel="stylesheet" href="estilo.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>  
+
+    <div class="container">
+        <div class="hero">
+            <h1>Monumental</h1>
+            <p>Alexis no nos repruebes</p>
+        </div>
+
+        <div class="button-group">
+            <button class="btn-yellow" id="irIndiceBtn">INDICE</button>
+        </div>
+
+        <div class="login-bar">
+            <button id="abrirLoginBtn" class="btn-login">Iniciar sesion</button>
+            <button id="cerrarSesionBtn" class="btn-logout" style="display: none;">Cerrar sesion</button>
+            <span id="usuarioEmail" class="usuario-email" style="display: none;"></span>
+        </div>
+
+        <div id="loginModal" class="modal-login" style="display: none;">
+            <div class="modal-contenido-login">
+                <button class="cerrar-login" id="cerrarModalLogin">Cerrar</button>
+                <h2>Bienvenido a Monumental</h2>
+                
+                <div id="formLogin">
+                    <input type="email" id="loginEmail" placeholder="Correo electronico" required>
+                    <input type="password" id="loginPassword" placeholder="Contrasena" required>
+                    <button id="btnIniciarSesion">Iniciar sesion</button>
+                    <p>No tienes cuenta? <a href="#" id="mostrarRegistro">Registrate aqui</a></p>
+                </div>
+                
+                <div id="formRegistro" style="display: none;">
+                    <input type="email" id="registroEmail" placeholder="Correo electronico" required>
+                    <input type="password" id="registroPassword" placeholder="Contrasena" required>
+                    <input type="password" id="registroPassword2" placeholder="Confirmar contrasena" required>
+                    <button id="btnRegistrarse">Registrarse</button>
+                    <p>Ya tienes cuenta? <a href="#" id="mostrarLogin">Iniciar sesion</a></p>
+                </div>
+            </div>
+        </div>
+
+        <button class="btn-favoritos" id="verFavoritosBtn">Mis Favoritos</button>
+
+        <div class="info-cards">
+            <div class="card">
+                <h3>Quienes Somos</h3>
+                <p>Somos un equipo apasionado por la historia, la cultura y la tecnologia. Estudiantes comprometidos con rescatar y compartir el valor de los monumentos mas emblematicos de Mexico. A traves de este proyecto, combinamos diseno, programacion e investigacion para acercar el patrimonio cultural a cualquier persona</p>
+            </div>
+            <div class="card">
+                <h3>Por que</h3>
+                <p>Porque creemos que cada monumento cuenta una historia que merece ser conocida. Decidimos crear esta pagina como una herramienta educativa, visual e interactiva para que mas personas descubran, valoren y se sientan orgullosas de su identidad. Ademas, es nuestra forma de demostrar que el aprendizaje puede ser colorido, dinamico y monumental.</p>
+            </div>
+        </div>
+        
+        <div class="developers-section">
+            <h2 class="section-title">Desarrolladores</h2>
+            <div class="developers-grid">
+                
+                <div class="developer-card">
+                    <div class="developer-photo">
+                        <img src="imagenes/Elias.jpg" alt="Elias">
+                    </div>
+                    <div class="developer-info">
+                        <h3>Elias Rey</h3>
+                        <p class="developer-role">Disenador y Desarrollador Web, Modelador 3D y Coordinador de Equipos</p>
+                        <p class="developer-description">Se encargo del diseno, programacion y desarrollo de la pagina web, asi como de la investigacion e integracion de la informacion de los monumentos. Tambien participo en el modelado 3D, brindo apoyo general en distintas areas del proyecto y coordino a los equipos de trabajo para asegurar el cumplimiento de los objetivos.</p>
+                    </div>
+                </div>
+                
+                <div class="developer-card">
+                    <div class="developer-photo">
+                        <img src="imagenes/Toledo.jpg" alt="Toledo">
+                    </div>
+                    <div class="developer-info">
+                        <h3>Tolei</h3>
+                        <p class="developer-role">Modelador 3D y Coordinador de Integracion de Contenido</p>
+                        <p class="developer-description">Se encargo de la creacion y modelado de diversos monumentos en Blender. Ademas, brindo apoyo a los distintos equipos de trabajo durante el desarrollo del proyecto y fue responsable de recopilar, organizar e integrar los modelos y archivos generados por los participantes para su uso final.</p>
+                    </div>
+                </div>
+
+                <div class="developer-card">
+                    <div class="developer-photo">
+                        <img src="imagenes/Ozlem.jpg" alt="Ozlem">
+                    </div>
+                    <div class="developer-info">
+                        <h3>Ozlem</h3>
+                        <p class="developer-role">Modeladora 3D, Desarrolladora de Interfaz y Coordinadora del Proyecto</p>
+                        <p class="developer-description">Se encargo del modelado de monumentos en 3D y del desarrollo de la interfaz en Unity para la reproduccion de audios. Ademas, colaboro en el diseno del album y se desempeno como coordinadora principal del proyecto, supervisando la organizacion de actividades, la comunicacion entre los integrantes y el seguimiento de las distintas etapas de desarrollo.</p>
+                    </div>
+                </div>
+
+                <div class="developer-card">
+                    <div class="developer-photo">
+                        <img src="imagenes/Rene.jpg" alt="Rene">
+                    </div>
+                    <div class="developer-info">
+                        <h3>Rene</h3>
+                        <p class="developer-role">Responsable de Contenido y Diseno del Album</p>
+                        <p class="developer-description">Se desempeno como responsable principal del album del proyecto, encargandose de la busqueda, recopilacion e integracion de la informacion e imagenes de los monumentos. Ademas, colaboro en el diseno estetico del album y en la organizacion de su contenido para garantizar una presentacion clara y atractiva.</p>
+                    </div>
+                </div>
+
+                <div class="developer-card">
+                    <div class="developer-photo">
+                        <img src="imagenes/Valentina.jpg" alt="Valentina">
+                    </div>
+                    <div class="developer-info">
+                        <h3>Valentina</h3>
+                        <p class="developer-role">Modeladora 3D y Disenadora de Contenido</p>
+                        <p class="developer-description">Se encargo del modelado de monumentos en Blender y colaboro en la busqueda y recopilacion de informacion para su incorporacion en el album del proyecto. Ademas, fue responsable del diseno, seleccion y organizacion de las estampas incluidas en el album, asi como de su contenido informativo.</p>
+                    </div>
+                </div>
+
+                <div class="developer-card">
+                    <div class="developer-photo">
+                        <img src="imagenes/Axel.jpg" alt="Axel">
+                    </div>
+                    <div class="developer-info">
+                        <h3>Axel</h3>
+                        <p class="developer-role">Desarrollador e Integrador de Aplicaciones</p>
+                        <p class="developer-description">Se encargo de la generacion y compilacion de los archivos APK del proyecto en Unity, verificando su correcto funcionamiento y preparando las versiones finales para su distribucion y prueba en dispositivos Android.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        
+        <footer>Alexis no nos repruebes es enserio</footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
